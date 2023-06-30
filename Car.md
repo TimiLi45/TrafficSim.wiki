@@ -14,7 +14,7 @@ Possible values include none, drive and stop.
 
 ***
 
-## **The class car**
+## **The class Car**
 
 ### public void SetData
 
