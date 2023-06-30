@@ -20,7 +20,6 @@ Possible values include none, drive and stop.
 
 SetData is used to set all initial variable values of an instance, by being called right after creation of the GameObject to which this script is attached. Values given are trafficManager (GameObject), startNode (Node) and color (Color). It also setes the currentStreet (GameObject) and ensures that if there is no start node or no currentStreet the car will delete itself. It also generates the model of the car via the GenerateModel function and sets the currentBehaviour to drive.
 
-
 ### void OnCollisionEnter
 
 This is a unity given function, inherited from MonoBehaviour. It triggers when this object is touched by something else. The code in this function only executes if the other object also is a car. If this is the case, the cars both get their currentBehaviour set to none and after being thrown in a random direction will be deleted.
