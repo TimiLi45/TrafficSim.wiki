@@ -2,7 +2,7 @@
 * [Home](https://github.com/TimiLi45/TrafficSim/wiki)
 
 **Project description in german**
-* [Projekt Beschreibung]()
+* [Projekt Beschreibung](https://github.com/TimiLi45/TrafficSim/wiki/Projekt-Beschreibung)
 
 **Documentation**
 * [Car]()
