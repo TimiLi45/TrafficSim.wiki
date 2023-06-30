@@ -1,1 +1,1 @@
-Welcome to the TrafficSim wiki!
+Welcome!
