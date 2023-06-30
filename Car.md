@@ -18,7 +18,7 @@ Possible values include none, drive and stop.
 
 ### public void SetData
 
-SetData is used to set all initial variable values of an instance, by being called right after creation of the GameObject to which this script is attached. Values given are trafficManager (GameObject), startNode (Node) and color (Color). It also setes the currentStreet (GameObject) and ensures that if there is no start node or no currentStreet the car will delete itself. It also generates the model of the car via the GenerateModel function and sets the currentBehaviour to drive.
+SetData is used to set all initial variable values of an instance, by being called right after creation of the GameObject to which this script is attached to. Values given are trafficManager (GameObject), startNode (Node) and color (Color). It also setes the currentStreet (GameObject) and ensures that if there is no start node or no currentStreet the car will delete itself. It also generates the model of the car via the GenerateModel function and sets the currentBehaviour to drive.
 
 ### void OnCollisionEnter
 
