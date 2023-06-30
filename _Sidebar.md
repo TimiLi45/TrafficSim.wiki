@@ -6,7 +6,7 @@
 
 **Documentation**
 * [Car](https://github.com/TimiLi45/TrafficSim/wiki/Car)
-* [CarSpawner]()
+* [CarSpawner](https://github.com/TimiLi45/TrafficSim/wiki/CarSpawner)
 * [CameraController]()
 * [InteractionManager]()
 * [Node]()
