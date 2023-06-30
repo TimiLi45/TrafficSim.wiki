@@ -1,4 +1,3 @@
-# Car
 The class car contains all logic for the cars, like drivin or selecting the route to their target.
 
 ***
