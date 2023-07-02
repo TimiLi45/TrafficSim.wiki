@@ -8,7 +8,7 @@ The class InteractionManager contains all logic for rendering the node and stree
 
 This is a unity given function, inherited from MonoBehaviour. It triggers when the GameObject this script is attached to gets activated. Here the mainCamera (Camera) and trafficManager (TrafficManager) gets set.
 
-### voud Update
+### void Update
 
 This is a unity given function, inherited from MonoBehaviour. It triggers every tick. Here most other functions just get executed.
 
@@ -18,7 +18,7 @@ This activates all the sphere object that represent the WayPoints if f3 is press
 
 ### private void RenderStreetIDs
 
-This renders all street IDs above the streets when the tab key is pressed.
+This renders all street IDs above the streets when the tab key is pressed. (Should change it to generate the IDs in the Street class and only activate them here.)
 
 ### private void RenderNodeIDsAndPositions
 
